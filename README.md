@@ -102,7 +102,7 @@ User → React Frontend → Axios → Express Backend → Mongoose → MongoDB
 
 ### Dashboard
 
-StudyMate Dashboard!(client/src/Screenshots/Dashboard.png)
+StudyMate Dashboard!(<client/src/Screenshots/Dashboard.png)
 
 ### Add Study Task
 
@@ -119,7 +119,6 @@ Study Task List![alt text](<client/src/Screenshots/My Study Task.png>)
 ### Search and Filter
 
 Search and Filter Study Tasks![alt text](<client/src/Screenshots/Search &Filters.png>)
-
 
 
 ## Testing
