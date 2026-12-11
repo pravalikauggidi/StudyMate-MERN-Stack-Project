@@ -168,17 +168,17 @@ Code0 suggestions were reviewed before implementation. The relevant changes were
 
 ## Live Application
 
-Live Demo: Add your deployed frontend URL here.
+Live Demo: https://study-mate-mern-stack-project.vercel.app/
 
-GitHub Repository: Add your public GitHub repository URL here.
+GitHub Repository: https://github.com/pravalikauggidi/StudyMate-MERN-Stack-Project.git
 
-Backend API: Add your deployed backend URL here.
+Backend API: https://studymate-mern-stack-project.onrender.com
 
 ## Deployment
 
-Frontend: Vercel (after deployment)
+Frontend: Vercel
 
-Backend: Render (after deployment)
+Backend: Render 
 
 Database: MongoDB Atlas
 
