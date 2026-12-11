@@ -102,11 +102,11 @@ User → React Frontend → Axios → Express Backend → Mongoose → MongoDB
 
 ### Dashboard
 
-StudyMate Dashboard!(<client/src/Screenshots/Dashboard.png)
+StudyMate Dashboard!![alt text](client/src/Screenshots/Dashboard.png)
 
 ### Add Study Task
 
-Add Study Task Form !(<client/src/Screenshots/Add Study Task.png>)
+Add Study Task Form![alt text](<client/src/Screenshots/Add Study Task.png>)
 
 ### Study Progress
 
