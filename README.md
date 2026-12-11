@@ -201,4 +201,4 @@ After deployment, test the major application features, including:
 
 Pravalika
 
-GitHub: Add your GitHub profile URL here.
+GitHub:https://github.com/pravalikauggidi 
